@@ -1,0 +1,6 @@
+python312.zip
+.
+DLLs
+Lib
+# Uncomment to run site.main() automatically
+import site

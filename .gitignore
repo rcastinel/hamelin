@@ -1,0 +1,21 @@
+
+# --- macOS ---
+.DS_Store
+ 
+# --- Python : bytecode et environnements virtuels ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+ 
+# --- Trace de profilage (contient des chemins locaux) ---
+profile.json
+*.speedscope.json
+ 
+# --- Fichiers qui contiennent des chemins de ta machine ---
+windows/GUI/devices/drivers/stg5_settings.json
+windows/latest_requirements_GUI.txt
+# Lanceurs pip/virtualenv : chemin de python.exe ecrit en dur (machine locale)
+# -> utiliser "python -m pip" a la place
+windows/Scripts/
+ 

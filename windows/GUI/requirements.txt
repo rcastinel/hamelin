@@ -1,0 +1,10 @@
+# Only ONE OpenCV package must be installed: uninstall opencv-python if present.
+opencv-contrib-python>=4.7     # contrib: needed for ChArUco (cv2.aruco)
+numpy
+pillow
+pyserial                       # camera latency test (Arduino)
+psutil                         # process priorities
+# Optional, Windows: camera names in "Select camera source"
+pygrabber
+# Closed loop (in the DLC-Live environment): dlclive, torch
+# STG5 driver: pythonnet (+ McsUsbNet.dll from github.com/multichannelsystems/McsUsbNet_Examples)
